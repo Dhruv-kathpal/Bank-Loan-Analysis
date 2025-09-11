@@ -35,7 +35,7 @@ This project undertakes a comprehensive analysis of bank loan data, leveraging S
 
 ## Data Source
 
-The project is based on a comprehensive [dataset]([https://github.com/Dhruv-kathpal/Bank-Loan-Analysis/blob/main/data/financial_loan.csv]) stored in SQL Server, encompassing various aspects of bank loans, including loan amounts, issue dates, interest rates, DTI ratios, and loan statuses.
+The project is based on a comprehensive **[dataset]**([https://github.com/Dhruv-kathpal/Bank-Loan-Analysis/blob/main/data/financial_loan.csv]) stored in SQL Server, encompassing various aspects of bank loans, including loan amounts, issue dates, interest rates, DTI ratios, and loan statuses.
 
 ---
 
