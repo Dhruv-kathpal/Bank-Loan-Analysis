@@ -9,7 +9,6 @@
 - [Methodology](#methodology)
 - [Key Insights and Findings](#key-insights-and-findings)
 - [Tools and Technologies Used](#tools-and-technologies-used)
-- [Future Work](#future-work)
 - [Principal Visualizations](#principal-visualizations)
 - [Data Visualization Interfaces](#data-visualization-interfaces)
 - [Terminologies Used in Data](#terminologies-used-in-data)
@@ -34,7 +33,7 @@ This project undertakes a comprehensive analysis of bank loan data, leveraging S
 
 ## Data Source
 
-The project is based on a comprehensive [dataset]([[https://github.com/Dhruv-kathpal/Bank-Loan-Analysis/blob/main/data/financial_loan.csv]](https://github.com/Dhruv-kathpal/Bank-Loan-Analysis/blob/main/Bank-Loan-Analysis/data/financial_loan.csv)) stored in SQL Server, encompassing various aspects of bank loans, including loan amounts, issue dates, interest rates, DTI ratios, and loan statuses.
+The project is based on a comprehensive ![dataset](https://drive.google.com/drive/folders/1rwe1ylS4evEB5xlcSm8M90-IRHOC4dcw?usp=sharing) stored in SQL Server, encompassing various aspects of bank loans, including loan amounts, issue dates, interest rates, DTI ratios, and loan statuses.
 
 ---
 
@@ -116,13 +115,13 @@ Our approach to analyzing the bank loan data involved a multi-step, systematic p
 ## Principal Visualizations
 
 ### Summary Panel
-![summary](https://github.com/Dhruv-kathpal/Bank-Loan-Analysis/blob/main/assets/summary.jpg)
+![summary](https://drive.google.com/file/d/1JqZRbptJKQ_el6JPJNuvK3oBhVcq-q5b/view?usp=drive_link)
 
 ### Overview Display
-![overview](Bank-Loan-Analysis/assets/overview.jpg)
+![overview]((https://drive.google.com/drive/folders/1HrL7qG5RErImvc8q73QlYbSx8qfIipqY?usp=sharing))
 
 ### Detailed Insights Interface
-![details](https://github.com/Dhruv-kathpal/Bank-Loan-Analysis/blob/main/assets/details.jpg)
+![details]((https://drive.google.com/file/d/1tfgRHZDDJd9TqPoSsm9g1okQpBh5KRQs/view?usp=drive_link))
 
 ---
 
