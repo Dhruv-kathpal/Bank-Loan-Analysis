@@ -141,7 +141,7 @@ Dive deeper into our bank loan analysis project with our interactive data visual
   <tr>
     <td><strong>Link</strong></td>
      <td align="center"><a href="https://indianinstituteoftechnol299-my.sharepoint.com/:u:/g/personal/22je0321_iitism_ac_in/Eepcdfh2i-xLqlym37wUVz0B6SJ32wfuisxewKC372nEqA?e=PkZXuo"><img src="https://img.shields.io/badge/Microsoft%20Power%20BI-View%20Dashboard-gold?logo=powerbi" alt="Power BI"></a></td>
-    <td align="center"><a href='#'><img alt='Summary ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Ba&#47;BankAnalysisDashboard_17575371117130&#47;Summary&#47;1_rss.png' style='border: none' /></a></td>
+    <td align="center"><a href='#'><img alt='Summary ' src='[https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Ba&#47;BankAnalysisDashboard_17575371117130&#47;Summary&#47;1_rss.png](https://public.tableau.com/views/BankAnalysisDashboard_17575371117130/Summary?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)' style='border: none' /></a></td>
   </tr>
   <tr>
     <td><strong>Overview</strong></td>
@@ -196,7 +196,6 @@ This project has provided valuable insights into the bank's loan portfolio, high
 
 The visualizations and findings presented in the Power BI and Tableau dashboards offer a clear understanding of the loan portfolio's performance and risk profiles. Moving forward, these insights will guide in optimizing loan offerings, improving financial health assessments, and enhancing customer satisfaction.
 
-Thank you for exploring the bank loan analysis project. We look forward to continuing to leverage data-driven approaches to drive business forward.
 
 ---
 
