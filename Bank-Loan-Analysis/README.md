@@ -119,7 +119,7 @@ Our approach to analyzing the bank loan data involved a multi-step, systematic p
 ![summary](https://github.com/Dhruv-kathpal/Bank-Loan-Analysis/blob/main/assets/summary.jpg)
 
 ### Overview Display
-![overview](https://github.com/Dhruv-kathpal/Bank-Loan-Analysis/blob/main/assets/summary.jpg)
+![overview](Bank-Loan-Analysis/assets/overview.jpg)
 
 ### Detailed Insights Interface
 ![details](https://github.com/Dhruv-kathpal/Bank-Loan-Analysis/blob/main/assets/details.jpg)
