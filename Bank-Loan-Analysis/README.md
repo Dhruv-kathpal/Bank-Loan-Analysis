@@ -16,7 +16,6 @@
 - [Getting Started](#getting-started)
 - [Contribution](#contribution)
 - [Conclusion](#conclusion)
-- [MIT License](#mit-license)
 
 ## Project Overview
 
