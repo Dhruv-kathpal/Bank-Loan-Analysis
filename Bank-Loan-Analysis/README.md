@@ -33,7 +33,7 @@ This project undertakes a comprehensive analysis of bank loan data, leveraging S
 
 ## Data Source
 
-The project is based on a comprehensive ![dataset](https://drive.google.com/drive/folders/1rwe1ylS4evEB5xlcSm8M90-IRHOC4dcw?usp=sharing) stored in SQL Server, encompassing various aspects of bank loans, including loan amounts, issue dates, interest rates, DTI ratios, and loan statuses.
+The project is based on a comprehensive [dataset](#https://drive.google.com/drive/folders/1rwe1ylS4evEB5xlcSm8M90-IRHOC4dcw?usp=sharing) stored in SQL Server, encompassing various aspects of bank loans, including loan amounts, issue dates, interest rates, DTI ratios, and loan statuses.
 
 ---
 
