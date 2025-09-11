@@ -141,7 +141,12 @@ Dive deeper into our bank loan analysis project with our interactive data visual
   <tr>
     <td><strong>Link</strong></td>
      <td align="center"><a href="https://indianinstituteoftechnol299-my.sharepoint.com/:u:/g/personal/22je0321_iitism_ac_in/Eepcdfh2i-xLqlym37wUVz0B6SJ32wfuisxewKC372nEqA?e=PkZXuo"><img src="https://img.shields.io/badge/Microsoft%20Power%20BI-View%20Dashboard-gold?logo=powerbi" alt="Power BI"></a></td>
-    <td align="center"><a href='[https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Ba&#47;BankAnalysisDashboard_17575371117130&#47;Summary&#47;1_rss.png](https://public.tableau.com/views/BankAnalysisDashboard_17575371117130/Summary?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)'><img alt='Summary ' src='[https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Ba&#47;BankAnalysisDashboard_17575371117130&#47;Summary&#47;1_rss.png](https://public.tableau.com/views/BankAnalysisDashboard_17575371117130/Summary?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)' style='border: none' /></a></td>
+   <td align="center">
+  <a href="https://public.tableau.com/views/BankAnalysisDashboard_17575371117130/Summary?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link">
+    <img alt="Summary" src="https://public.tableau.com/static/images/Ba/BankAnalysisDashboard_17575371117130/Summary/1_rss.png" style="border:none;" />
+  </a>
+</td>
+
   </tr>
   <tr>
     <td><strong>Overview</strong></td>
